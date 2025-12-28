@@ -1,0 +1,7 @@
+Need to prepare a project for the Gemini Live audio as an AI pilot where the overview of the project is workplace incident management. 
+
+Basic Logic of this project is by using AI for emergency. Whenever the person had got stuck in the incident the victim/witness must report the incident to you and custom system prompt takes place and asks questions about `victim name/responder name`, `victim name`, `date`, `time`, `location`, `severity of the incident`, `victim condition`, `responder condition`, `no of peoples` where the no. of people is required where there are more number of people have got stuck in the incident. `no of peoples` are not required while for detailed response. If it was for staggered response then `no of peoples` is required. After this it must be evaluvated by the AI whether it got all questions are satisfied and must report to the user to confirm all details are filled correctly and it must trigger an alert to the rescue team and also it should be stored in the database. After that the rescue team must take action based on the incident. Database is not required for now. Go with `.csv` file for now.
+
+Tech Stack is python. (Deployment can be planned later)
+
+Provide an implementation plan for this project.

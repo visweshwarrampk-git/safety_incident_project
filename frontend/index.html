@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Incident Pilot - Emergency Reporting System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🚨 Incident Pilot</h1>
+        <p class="subtitle">Emergency Workplace Incident Reporting System</p>
+      </header>
+
+      <main>
+        <!-- Connection Status -->
+        <div class="status-bar">
+          <div class="status-indicator" id="statusIndicator">
+            <span class="status-dot"></span>
+            <span id="statusText">Disconnected</span>
+          </div>
+        </div>
+
+        <!-- Transcript Display -->
+        <div class="transcript-container">
+          <h2>Conversation</h2>
+          <div class="transcript" id="transcript">
+            <div class="message system-message">
+              <strong>System:</strong> Click "Start Recording" to begin
+              reporting an incident.
+            </div>
+          </div>
+        </div>
+
+        <!-- Audio Controls -->
+        <div class="controls">
+          <button id="recordButton" class="btn btn-record" disabled>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path
+                d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"
+              ></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="23"></line>
+              <line x1="8" y1="23" x2="16" y2="23"></line>
+            </svg>
+            <span id="recordButtonText">Start Recording</span>
+          </button>
+
+          <button id="stopButton" class="btn btn-stop" style="display: none">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="6" width="12" height="12"></rect>
+            </svg>
+            <span>Stop Recording</span>
+          </button>
+
+          <button
+            id="disconnectButton"
+            class="btn btn-disconnect"
+            style="display: none"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path d="M18 6L6 18M6 6l12 12"></path>
+            </svg>
+            <span>Disconnect</span>
+          </button>
+        </div>
+
+        <!-- Audio Visualization -->
+        <div
+          class="audio-visualizer"
+          id="audioVisualizer"
+          style="display: none"
+        >
+          <canvas id="visualizerCanvas"></canvas>
+        </div>
+      </main>
+
+      <footer>
+        <p>⚠️ For Emergency Use Only | Powered by Google Gemini AI</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
